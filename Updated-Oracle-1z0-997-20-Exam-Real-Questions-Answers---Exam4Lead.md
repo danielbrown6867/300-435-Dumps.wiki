@@ -34,8 +34,6 @@ You must be searching for a suitable study material but it is difficult to decid
 
 •	Design, implement and operate solutions for security and governance
 •	Design, implement and operate solutions to meet compliance requirements
-
-![](http://files.groupspaces.com.s3.amazonaws.com/thumb/S32236/32236896/c0d260e74632edffcdccd2afd1e872df?AWSAccessKeyId=0A8Z1WYDADBF2DZEBCG2&Expires=1596638521&Signature=KvemOjdm9a47Sy%2FeMbNyYlsjyU4%3D)
  
 If you want passing guarantee for your IT exam then you should visit Exam4Lead because this is only site which can satisfy you. You will find here **[1Z0-997-20 Dumps PDF](https://www.exam4lead.com/oracle.html)** which will contain all the relevant data about exam which will help you to understand all the topics very well. After preparing from this material you will be very confident while going for your exam. Price is very reasonable with money back guarantee for 1Z0-997-20 exam. But still you can download free demo questions so that you prepare with full faith.
 
