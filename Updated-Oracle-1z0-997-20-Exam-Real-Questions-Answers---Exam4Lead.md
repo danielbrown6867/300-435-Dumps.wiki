@@ -2,25 +2,36 @@ You must be searching for a suitable study material but it is difficult to decid
  
 ![](http://files.groupspaces.com/70-412Dumps/files/2420180/DLb9puXmcbzAqtcslNVM/book+white+.png?view&size=sw)
 
-Plan and design solutions in Oracle Cloud Infrastructure (OCI)
+**Plan and design solutions in Oracle Cloud Infrastructure (OCI)**
+
 •	Plan and design solutions to meet business and technical requirements
 •	Create architecture patterns including N-tier applications, microservices, and serverless architectures
 •	Design scalable and elastic solutions for high availability and disaster recovery
-Design, implement and operate databases in OCI
+
+**Design, implement and operate databases in OCI**
+
 •	Evaluate and implement databases
 •	Operate and troubleshoot databases
-Migrate on-premises workloads to OCI
+
+**Migrate on-premises workloads to OCI**
+
 •	Design strategy for migrating on-premises workloads to OCI
 •	Implement and troubleshoot database migrations
-Implement and operate solutions in OCI
+
+**Implement and operate solutions in OCI**
+
 •	Implement solutions to meet business and technical requirements
 •	Operate and troubleshoot solutions on OCI
 •	(NEW for 2020) Conduct Monitoring, observability and alerting in OCI
 •	(NEW for 2020) Manage infrastructure using OCI CLI, APIs and SDKs
-Design for hybrid cloud architecture
+
+**Design for hybrid cloud architecture**
+
 •	Design and implement hybrid network architectures to meet high availability, bandwidth and latency requirements
 •	Evaluate multi-cloud solution architectures
-Design for Security and Compliance
+
+**Design for Security and Compliance**
+
 •	Design, implement and operate solutions for security and governance
 •	Design, implement and operate solutions to meet compliance requirements
 
