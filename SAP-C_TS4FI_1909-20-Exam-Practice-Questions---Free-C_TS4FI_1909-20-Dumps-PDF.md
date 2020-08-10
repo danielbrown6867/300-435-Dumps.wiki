@@ -2,11 +2,15 @@ Make your way to success with the help of **[C_TS4FI_1909 Dumps](https://www.exa
 
 ![](http://files.groupspaces.com.s3.amazonaws.com/thumb/S32236/32236889/a33bc41aaed6181e18357865cbde64b4?AWSAccessKeyId=0A8Z1WYDADBF2DZEBCG2&Expires=1597057114&Signature=a39OGoxxLhBA%2BJ1BQ5VKmHAmcOU%3D)
 
-Exam Code: C_TS4FI_1909
-Duration: 180 mins
-Vendor: SAP
-Languages: German, English, Spanish, French, Japanese, Korean, Chinese
-Exam Name: SAP Certified Application Associate - SAP S/4HANA for Financial Accounting Associates (SAP S/4HANA 1909)
+**Exam Code:** C_TS4FI_1909
+
+**Duration:** 180 mins
+
+**Vendor:** SAP
+
+**Languages:** German, English, Spanish, French, Japanese, Korean, Chinese
+
+**Exam Name:** SAP Certified Application Associate - SAP S/4HANA for Financial Accounting Associates (SAP S/4HANA 1909)
 
 The "SAP Certified Application Associate - SAP S/4HANA for Financial Accounting Associates (SAP S/4HANA 1909)" certification exam verifies that the candidate possesses fundamental knowledge and proven skills in the area of SAP S/4HANA Financial Accounting. It tests that the candidate has a good overall understanding within this consultant profile and can implement this knowledge practically in projects under the guidance of an experienced consultant. It is recommended as an entry-level qualification to allow consultants to get acquainted within Financial Accounting projects. This certificate is the ideal starting point for a professional career as a Financial Accounting consultant on SAP S/4HANA. If experience in SAP implementation projects of Financial Accounting are added over years, a professional career can be validated by taking a second exam: "SAP Certified Application Professional - Financials in SAP S/4HANA for SAP ERP Financials experts".
 
