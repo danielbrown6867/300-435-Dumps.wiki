@@ -9,7 +9,7 @@ Now you can improve your performance many times by downloading **[C_TS4CO_1909 O
 
 The 'SAP Certified Application Associate - SAP S/4HANA for Management Accounting Associates (SAP S/4HANA 1909)' certification exam verifies that the candidate possesses fundamental knowledge and proven skills in the area of SAP S/4HANA Management Accounting. It tests that the candidate has a good overall understanding within this consultant profile and can implement this knowledge practically in projects under the guidance of an experienced consultant. It is recommended as an entry-level qualification to allow consultants to get acquainted within Management Accounting projects. This certificate is the ideal starting point for a professional career as a Management Accounting consultant on SAP S/4HANA. If experience in SAP implementation projects of Management Accounting are added over years, a professional career can be validated by taking a second exam which focuses on the migration from SAP ERP to SAP S/4HANA: "SAP Certified Application Professional - Financials in SAP S/4HANA for SAP ERP Financials experts".
 
-**### Topic Areas:** 
+**Topic Areas:** 
 
 •	Cost Center Accounting> 12%
 
